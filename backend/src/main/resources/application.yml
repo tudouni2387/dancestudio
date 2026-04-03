@@ -1,0 +1,42 @@
+server:
+  port: 8080
+  tomcat:
+    max-http-form-post-size: 524288000  # 500MB，需与 multipart 一致
+
+spring:
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 500MB
+      max-request-size: 500MB
+  datasource:
+    url: jdbc:mysql://localhost:3306/dance_studio?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=UTF-8
+    username: root
+    password: 987789
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  jackson:
+    serialization:
+      WRITE_DATES_AS_TIMESTAMPS: false
+
+  web:
+    resources:
+      static-locations: classpath:/static/,file:./uploads/
+
+logging:
+  level:
+    org.springframework.web: INFO
+    org.hibernate.SQL: DEBUG
+
+cloudinary:
+  cloud-name: dsy2qcx5y
+  api-key: 274364852223832
+  api-secret: y2b4KoXw5jS8sXbR7KSEZ0F0unc

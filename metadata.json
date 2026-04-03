@@ -1,0 +1,8 @@
+
+{
+  "name": "Cypher Board - Dance Studio Management",
+  "description": "A comprehensive dance studio platform featuring admin dashboards, class bookings, student profiles, and a video vault, powered by Gemini for personalized dance coaching.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
